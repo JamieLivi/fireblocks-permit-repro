@@ -33,7 +33,7 @@ This suggests the EIP-712 typed data is correctly formatted. MetaMask appears to
 
 ### 1. Main Approval Screen
 
-![Main approval screen](IMG_4403.PNG)
+<img src="IMG_4403.PNG" alt="Main approval screen" style="max-width: 300px;">
 
 The "Approve allowance" screen shows:
 - **"To transfer: 1250000 AVAX"**
@@ -45,7 +45,7 @@ The screen does show "USDC (USD Coin)" below, but the amount displays as AVAX wi
 
 ### 2. Token Information
 
-![Token info modal](IMG_4404.PNG)
+<img src="IMG_4404.PNG" alt="Token info modal" style="max-width: 300px;">
 
 When tapping the token info, Fireblocks shows:
 - **Token symbol:** USDC
@@ -58,7 +58,7 @@ This indicates Fireblocks has the correct token metadata available.
 
 ### 3. Raw EIP-712 Message Payload
 
-![Message payload](IMG_4405.PNG)
+<img src="IMG_4405.PNG" alt="Message payload" style="max-width: 300px;">
 
 The "View payload" screen shows the raw EIP-712 message:
 - **Value:** 1250000 (raw uint256)
@@ -72,7 +72,7 @@ The raw value `1250000` with 6 decimals equals `1.25` USDC.
 
 ### 4. EIP-712 Domain
 
-![Domain info](IMG_4406.PNG)
+<img src="IMG_4406.PNG" alt="Domain info" style="max-width: 300px;">
 
 The EIP-712 domain section shows:
 - **Name:** USD Coin
@@ -120,21 +120,6 @@ bun run dev
 3. Select a chain (Avalanche, Ethereum, Polygon, or Arbitrum)
 4. Click "Test Permit Signing"
 5. Observe the display in Fireblocks mobile app
-
----
-
-## Multi-Chain Testing
-
-The reproduction supports testing across multiple EVM chains:
-
-| Chain | USDC Contract | Observed Display |
-|-------|---------------|------------------|
-| Avalanche | `0xB97EF9Ef8734C71904D8002F8b6Bc66Dd9c48a6E` | 1250000 AVAX |
-| Ethereum | `0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48` | 1250000 ETH |
-| Polygon | `0x3c499c542cEF5E3811e1192ce70d8cC03d5c3359` | 1250000 MATIC |
-| Arbitrum | `0xaf88d065e77c8cC2239327C5EDb3A432268e5831` | 1250000 ETH |
-
-The behavior is consistent across all chains tested.
 
 ---
 
