@@ -33,7 +33,7 @@ This suggests the EIP-712 typed data is correctly formatted. MetaMask appears to
 
 ### 1. Main Approval Screen
 
-<img src="IMG_4403.PNG" alt="Main approval screen" style="max-width: 300px;">
+<img src="IMG_4403.PNG" alt="Main approval screen" width="300">
 
 The "Approve allowance" screen shows:
 - **"To transfer: 1250000 AVAX"**
@@ -45,7 +45,7 @@ The screen does show "USDC (USD Coin)" below, but the amount displays as AVAX wi
 
 ### 2. Token Information
 
-<img src="IMG_4404.PNG" alt="Token info modal" style="max-width: 300px;">
+<img src="IMG_4404.PNG" alt="Token info modal" width="300">
 
 When tapping the token info, Fireblocks shows:
 - **Token symbol:** USDC
@@ -58,7 +58,7 @@ This indicates Fireblocks has the correct token metadata available.
 
 ### 3. Raw EIP-712 Message Payload
 
-<img src="IMG_4405.PNG" alt="Message payload" style="max-width: 300px;">
+<img src="IMG_4405.PNG" alt="Message payload" width="300">
 
 The "View payload" screen shows the raw EIP-712 message:
 - **Value:** 1250000 (raw uint256)
@@ -72,7 +72,7 @@ The raw value `1250000` with 6 decimals equals `1.25` USDC.
 
 ### 4. EIP-712 Domain
 
-<img src="IMG_4406.PNG" alt="Domain info" style="max-width: 300px;">
+<img src="IMG_4406.PNG" alt="Domain info" width="300">
 
 The EIP-712 domain section shows:
 - **Name:** USD Coin
