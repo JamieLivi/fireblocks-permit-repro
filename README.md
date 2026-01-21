@@ -50,9 +50,10 @@ The screen does show "USDC (USD Coin)" below, but the amount displays as AVAX wi
 When tapping the token info, Fireblocks shows:
 - **Token symbol:** USDC
 - **Decimals:** 6
-- **Contract:** 0xA0b8...06eB48
+- **Blockchain:** Ethereum (incorrect - should be Avalanche C-Chain)
+- **Contract:** 0xA0b8...06eB48 (Ethereum USDC, not the expected Avalanche USDC)
 
-This indicates Fireblocks has the correct token metadata available.
+**Issue:** Fireblocks is looking up the token on Ethereum instead of Avalanche C-Chain. The permit was signed for Avalanche USDC (`0xB97EF9Ef8734C71904D8002F8b6Bc66Dd9c48a6E`) with domain version "2", but Fireblocks displays the Ethereum USDC contract.
 
 ---
 
